@@ -17,23 +17,39 @@ p,ul,ol{margin:0 0 1rem}li{margin:.35rem 0}ul,ol{padding-left:1.35rem}a{color:va
 <body>
 <main>
 <h1>Plaindash privacy policy</h1>
-<p><strong>Last updated:</strong> 27 December 2026</p>
+<p><strong>Last updated:</strong> 28 December 2026</p>
 <p>Plaindash is an Android app published by <strong>Aljaž Tajhman</strong> (developer name AljazDev on Google Play), a private person in Slovenia. Contact: <a href="mailto:aljaztajhman97@gmail.com">aljaztajhman97@gmail.com</a>. "I" below means me.</p>
 <h2>The short version</h2>
 <ul>
-<li>No account, no ads.</li>
-<li>The app asks once whether it may count which screens and buttons you use. Without your yes it counts nothing.</li>
-<li>What the app reads from your car stays on your phone, unless you share it yourself.</li>
-<li>There is no Plaindash server.</li>
+<li>No account, no ads. Everything in the app works if you share nothing.</li>
+<li>The app asks once whether you want to help make it better by sharing how you use it and what your car answers. Without your yes it sends nothing by itself.</li>
+<li>Your plate, location, routes, the serial number in your VIN and what you type are never sent by the app itself.</li>
+<li>You can change your answer in Settings at any time, separately for each of the two.</li>
 </ul>
 <h2>What stays on your phone</h2>
-<p>Your cars (including the vehicle identification number, VIN, that the car reports), scans, fault codes, trips and their readings, used-car checks, service reminders with your notes and costs, fill-ups, dashboard layouts, adapter details, settings, the debug logs of the last three times you used the app with an adapter, and the errors and crashes the app ran into. I can't see any of it.</p>
+<p>Your cars (including the vehicle identification number, VIN, that the car reports), scans, fault codes, trips and their readings, used-car checks, service reminders with your notes and costs, fill-ups, dashboard layouts, adapter details, settings, the debug logs of the last three times you used the app with an adapter, and the errors and crashes the app ran into. I can't see any of it, apart from what you share as described below.</p>
 <p>Android's cloud backup is switched off for the app, so none of it is copied to Google Drive. You can delete a single scan, a car with its history, or all data in the app. Uninstalling the app deletes everything too.</p>
-<h2>Usage counts, only if you say yes</h2>
-<p>If you agree, the app sends which of its screens and buttons you use, whether connecting to the car worked, and the app's version. I use it only to decide what to improve. It never sends your car, VIN, trips, readings, fault codes, location, phone model or anything you type.</p>
-<p>A random number goes with the counts, so that those of one use belong together. You get a new one each time the app starts, and after half an hour away from it. It is not stored on your phone, and I can't tell who you are or that two uses were yours.</p>
-<p>The counts go over an encrypted connection to TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany, which stores them in the EU for me. As with any connection, your phone's IP address reaches its server; TelemetryDeck says that it neither reads nor stores it for these counts (<a href="https://telemetrydeck.com/docs/guides/privacy-faq/">its explanation</a>).</p>
-<p>The legal basis is your consent (GDPR Art. 6(1)(a) and Art. 225 of the Slovenian Electronic Communications Act, ZEKom-2). You can take it back at any time under Vehicle &gt; Settings &gt; "Share which screens you use"; from then on nothing is counted. The app works the same either way.</p>
+<h2>How you use the app, only if you say yes</h2>
+<p>If you agree, the app sends:</p>
+<ul>
+<li><strong>What you use:</strong> which screens, sheets and buttons, in which order, how often and for how long; which readings you put on the dashboard, which alerts sounded, which notifications you opened, and whether a search found anything, never what you typed.</li>
+<li><strong>How it went:</strong> connecting (how long it took, how many tries, at which step and why it failed, how many Bluetooth devices were in reach, how long the connection lasted and why it ended), scans and checks, clearing codes, trips (length, number of readings, whether they started by themselves), and changes to your car's settings (which one, and whether it worked). This is sent as counts and ranges, for example that a scan took 40 seconds and found 2 to 5 codes, or that a trip took 30 minutes and was 10 to 50 km long, never where or which codes.</li>
+<li><strong>What you did with it:</strong> that you shared a report, made a backup, sent feedback, added a fill-up or logged a maintenance item (which kind of item, for example an oil change), never what was in them.</li>
+<li><strong>The app itself:</strong> its version, your settings in it, how many cars and whether an adapter are saved, how many times and on how many days you have used it, how long since the first and the last time, how fast it starts and draws, the errors it ran into, and how Android ended it.</li>
+<li><strong>Your phone:</strong> make and model, Android version, language, country setting, text size, screen size (small, medium or large) and light or dark look.</li>
+<li><strong>Your adapter and car:</strong> the adapter's type, chip and kind of connection; the car's make, model year, fuel type and the protocol it speaks, whether it is new to the app, or that it was a demo car.</li>
+</ul>
+<p>I use it only to decide what to improve and to find faults.</p>
+<p>A random number for your phone goes with it, so that I can see whether the app is used again. It is made when you say yes, says nothing about who you are, and is deleted from your phone when you switch the sharing off or delete all data in the app.</p>
+<p>It goes over an encrypted connection to TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany, which stores it in the EU for me. As with any connection, your phone's IP address reaches its server; TelemetryDeck says that it neither reads nor stores it for these counts (<a href="https://telemetrydeck.com/docs/guides/privacy-faq/">its explanation</a>).</p>
+<h2>What your car answers, only if you say yes or send it</h2>
+<p>Cars differ, and I can only make the app read yours well if I see what it answers. If you agree, the app sends a car report by itself after a scan that found something new, or after a connection that reached no car, at most 5 a day. You can also send one yourself with "Send car data", whatever you answered; the app then shows you the whole report first if you want.</p>
+<p>A report holds your car's make, model year, fuel and connection type; characters 1 to 8, 10 and 11 of the VIN, which name the model and factory and not your car; fault codes and what the car stored with them; what each of the car's computers answered, with its part and software numbers and how long it took; your adapter's name, type and version; and the app's version. The car's answers may include the mileage. If you send a report yourself, it also holds the model name if you type one.</p>
+<p>It does not hold the rest of the VIN, your name, trips, location, your phone's details or the time of the scan. I keep the day it arrived. Each report has its own random number and none that links it to your phone or to the usage above. With few people using the app, someone who sees both could still guess from the make and year that two entries belong together, so I don't call them anonymous.</p>
+<p>Reports are stored for me by Cloudflare, Inc. (USA) in a database limited to the EU. Your IP address is used for a moment to stop abuse and is not stored with the report. Reports are deleted after 24 months. For an earlier deletion, write to me with the report's number, which the app shows under "Send car data".</p>
+<h2>Your yes, and older versions</h2>
+<p>The legal basis for both is your consent (GDPR Art. 6(1)(a) and Art. 225 of the Slovenian Electronic Communications Act, ZEKom-2). You can take it back at any time under Vehicle &gt; Settings, with "Share how you use the app" and "Send car data by itself". The app works the same either way.</p>
+<p><strong>Older versions.</strong> Versions from before 28 December 2026 send no car reports and none of the details above: only which screens and buttons are used, whether connecting worked and the app's version, with a random number that is new each time the app starts. After the update the app asks you again before it sends more.</p>
 <h2>What leaves your phone, only when you do it</h2>
 <ol>
 <li><strong>Sharing.</strong> When you share a report, a trip file, a debug log ("Help add it" shares a debug log too) or feedback, Android hands it to the app you pick, and you choose who gets it. A scan report leaves the VIN out unless you tick it. A self-test report and the debug log show the VIN with 4 of its 17 characters hidden. The debug log also holds your phone's model and Android version, the app version, your adapter's name, the end of its Bluetooth address and the messages between the app and the car, for this time and up to two times before it, and the errors and crashes the app ran into, with when they happened. "Send feedback" shares what you write, your car's make and year, your adapter's name, your phone's model and Android version and the app version; it adds the debug log unless you switch that off.</li>
@@ -45,7 +61,7 @@ p,ul,ol{margin:0 0 1rem}li{margin:.35rem 0}ul,ol{padding-left:1.35rem}a{color:va
 <ul>
 <li><strong>Nearby devices (Bluetooth)</strong>: to find and talk to your OBD2 adapter. The app tells Android that it does not use this to work out your location.</li>
 <li><strong>Location, on Android 11 and older only</strong>: Android requires it for any Bluetooth search. The app never reads or stores your location.</li>
-<li><strong>Network</strong>: to talk to a Wi-Fi adapter on that adapter's own network, and to send the usage counts if you said yes.</li>
+<li><strong>Network</strong>: to talk to a Wi-Fi adapter on that adapter's own network, and to send what you agreed to share.</li>
 <li><strong>Notifications</strong>: for the ongoing trip recording and your service reminders.</li>
 </ul>
 <h2>What I get from Google Play and from you</h2>
@@ -54,7 +70,7 @@ p,ul,ol{margin:0 0 1rem}li{margin:.35rem 0}ul,ol{padding-left:1.35rem}a{color:va
 <h2>Children</h2>
 <p>Plaindash is made for drivers and is not directed at children.</p>
 <h2>Your rights</h2>
-<p>Under the GDPR you can ask me for access to, correction, deletion, restriction or a copy of your personal data, and object to its use. The only data about you I could hold is what you sent me; the rest is on your phone, under your control. Usage counts don't say whose they are, so I can't look up or delete yours. Write to <a href="mailto:aljaztajhman97@gmail.com">aljaztajhman97@gmail.com</a>. You can also complain to the Slovenian Information Commissioner (Informacijski pooblaščenec, <a href="https://www.ip-rs.si">www.ip-rs.si</a>) or the authority in your country.</p>
+<p>Under the GDPR you can ask me for access to, correction, deletion, restriction or a copy of your personal data, and object to its use. The only data about you I could hold is what you sent me or agreed to share; the rest is on your phone, under your control. A car report I can find by its number. Usage data carries only a random number that the app doesn't show and that TelemetryDeck stores scrambled, so I can't tell which is yours, and TelemetryDeck can only delete whole months, not the data of one phone. Switch the sharing off and nothing more is added. Write to <a href="mailto:aljaztajhman97@gmail.com">aljaztajhman97@gmail.com</a>. You can also complain to the Slovenian Information Commissioner (Informacijski pooblaščenec, <a href="https://www.ip-rs.si">www.ip-rs.si</a>) or the authority in your country.</p>
 <h2>Changes</h2>
 <p>I will update this page and its date when the way the app handles data changes, before that version reaches you.</p>
 </main>
